@@ -75,6 +75,15 @@ Please cite:
 
 **Ibrahim MM, Lacadie SA, Ohler U (2015). JAMM: A Peak Finder for Joint Analysis of NGS Replicates. _Bioinformatics_, 31(1): 48-55. doi: [10.1093/bioinformatics/btu568] (https://academic.oup.com/bioinformatics/article/31/1/48/23650618)**
 
+## de.NBI Service
+
+<img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="300">
+
+This is an approved de.NBI service.
+
+### License
+
+GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
 
 ---
 
